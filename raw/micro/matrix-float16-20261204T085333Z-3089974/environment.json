@@ -1,0 +1,23 @@
+{
+  "python": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+  "executable": "./envs/flashattention2-course/bin/python",
+  "torch": "2.2.2+cu121",
+  "torch_cuda": "12.1",
+  "flash_attn": "2.7.4.post1",
+  "triton": "2.2.0",
+  "numpy": "1.23.5",
+  "einops": "0.7.0",
+  "matplotlib": "3.7.0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_total_bytes": 25261047808,
+  "compute_capability": [
+    8,
+    9
+  ],
+  "cuda_visible_devices": "GPU-anonymized",
+  "physical_gpu_index": "7",
+  "tf32": false,
+  "dropout": 0.0,
+  "input_layout": "B,S,H,D (contiguous); output conversion included",
+  "scope": "attention operator; excludes QKV generation, projection, transfer, optimizer"
+}

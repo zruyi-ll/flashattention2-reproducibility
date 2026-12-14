@@ -1,0 +1,283 @@
+[
+  {
+    "name": "aten::transpose",
+    "count": 20,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 27,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::as_strided",
+    "count": 20,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 1,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::scaled_dot_product_attention",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 1788,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": -72,
+    "self_cuda_memory_bytes": -655360
+  },
+  {
+    "name": "aten::_scaled_dot_product_flash_attention",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 43,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::transpose",
+    "count": 20,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 25,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::as_strided",
+    "count": 20,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 1,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::_flash_attention_forward",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 79,
+    "self_cuda_us": 656,
+    "self_cpu_memory_bytes": 24,
+    "self_cuda_memory_bytes": -4194304
+  },
+  {
+    "name": "aten::empty_like",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 13,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 4194304
+  },
+  {
+    "name": "aten::empty_strided",
+    "count": 5,
+    "input_shapes": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 34,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 20971520
+  },
+  {
+    "name": "aten::empty",
+    "count": 20,
+    "input_shapes": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 38,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 56,
+    "self_cuda_memory_bytes": 655360
+  },
+  {
+    "name": "cudaStreamIsCapturing",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 1,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "cudaFuncSetAttribute",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 1,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "cudaLaunchKernel",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 34,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void pytorch_flash::flash_fwd_kernel<pytorch_flash::Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, pytorch_flash::Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, true, false, true, false>(pytorch_flash::Flash_fwd_params)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 656,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "[memory]",
+    "count": 6,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": -8,
+    "self_cuda_memory_bytes": -20971520
+  },
+  {
+    "name": "cudaDeviceSynchronize",
+    "count": 2,
+    "input_shapes": [],
+    "self_cpu_us": 338,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  }
+]

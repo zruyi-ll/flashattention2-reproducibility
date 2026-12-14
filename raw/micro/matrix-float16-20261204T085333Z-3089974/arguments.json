@@ -1,0 +1,20 @@
+{
+  "stage": "matrix",
+  "output": "raw/micro/matrix-float16-20261204T085333Z-3089974",
+  "dtype": "float16",
+  "include_cuda_graph": true,
+  "builtin_only": false,
+  "warmup": 10,
+  "repeats": 30,
+  "trials": 7,
+  "order_seed": 20261204,
+  "worker": false,
+  "verify_worker": false,
+  "backend": null,
+  "batch": 2,
+  "length": 512,
+  "heads": 8,
+  "head_dim": 64,
+  "causal": 1,
+  "mode": "forward"
+}

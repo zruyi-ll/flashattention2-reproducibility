@@ -1,0 +1,13 @@
+{
+  "data": "data/input.txt",
+  "output": "raw/language_model",
+  "worker": false,
+  "backend": null,
+  "mode": "train_step",
+  "length": 512,
+  "batch": 4,
+  "warmup": 10,
+  "repeats": 20,
+  "trials": 7,
+  "steps": 120
+}

@@ -1,0 +1,1739 @@
+
+{
+  "schemaVersion": 1,
+  "deviceProperties": [
+    {
+      "id": 0, "name": "NVIDIA GeForce RTX 4090", "totalGlobalMem": 25261047808,
+      "computeMajor": 8, "computeMinor": 9,
+      "maxThreadsPerBlock": 1024, "maxThreadsPerMultiprocessor": 1536,
+      "regsPerBlock": 65536, "regsPerMultiprocessor": 65536, "warpSize": 32,
+      "sharedMemPerBlock": 49152, "sharedMemPerMultiprocessor": 102400,
+      "numSms": 128, "sharedMemPerBlockOptin": 101376
+    }
+  ],
+  "record_shapes": 1,
+  "profile_memory": 1,
+  "traceEvents": [
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901871036, "dur": 9,
+    "args": {
+      "External id": 1025,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901871042, "dur": 1,
+    "args": {
+      "External id": 1026,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 1
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901871047, "dur": 2,
+    "args": {
+      "External id": 1027,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 2
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901871048, "dur": 0,
+    "args": {
+      "External id": 1028,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 3
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901871050, "dur": 2,
+    "args": {
+      "External id": 1029,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 4
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901871051, "dur": 1,
+    "args": {
+      "External id": 1030,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 5
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::scaled_dot_product_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901871057, "dur": 1868,
+    "args": {
+      "External id": 1031,"Concrete Inputs": ["", "", "", "", "0.", "True", ""], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "Scalar", "Scalar", ""], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 6
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_scaled_dot_product_flash_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872823, "dur": 99,
+    "args": {
+      "External id": 1032,"Concrete Inputs": ["", "", "", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 7
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872827, "dur": 3,
+    "args": {
+      "External id": 1033,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 8
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872829, "dur": 1,
+    "args": {
+      "External id": 1034,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 9
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872831, "dur": 2,
+    "args": {
+      "External id": 1035,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 10
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872832, "dur": 1,
+    "args": {
+      "External id": 1036,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 11
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872833, "dur": 2,
+    "args": {
+      "External id": 1037,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 12
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872834, "dur": 1,
+    "args": {
+      "External id": 1038,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 13
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_flash_attention_forward", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872840, "dur": 77,
+    "args": {
+      "External id": 1039,"Concrete Inputs": ["", "", "", "", "", "2048", "2048", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [2, 2048, 8, 64], [2, 2048, 8, 64], [], [], [], [], [], [], [], []], "Ev Idx": 14
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_like", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872844, "dur": 24,
+    "args": {
+      "External id": 1040,"Concrete Inputs": ["", "", "", "", "", ""], "Input type": ["c10::BFloat16", "", "", "", "", ""], "Input Dims": [[2, 2048, 8, 64], [], [], [], [], []], "Ev Idx": 15
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872847, "dur": 21,
+    "args": {
+      "External id": 1041,"Concrete Inputs": ["[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", "15", "0", "", ""], "Input type": ["ScalarList", "ScalarList", "Scalar", "Scalar", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 16
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872871, "dur": 5,
+    "args": {
+      "External id": 1042,"Concrete Inputs": ["[2, 8, 2048]", "6", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 17
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872883, "dur": 3,
+    "args": {
+      "External id": 1043,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 18
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872887, "dur": 1,
+    "args": {
+      "External id": 1044,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 19
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872912, "dur": 3,
+    "args": {
+      "External id": 1045,"Concrete Inputs": ["[0]", "15", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 20
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872918, "dur": 1,
+    "args": {
+      "External id": 1046,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 21
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872919, "dur": 0,
+    "args": {
+      "External id": 1047,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 22
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872930, "dur": 2,
+    "args": {
+      "External id": 1048,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 23
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872931, "dur": 1,
+    "args": {
+      "External id": 1049,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 24
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872942, "dur": 2,
+    "args": {
+      "External id": 1050,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 25
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872943, "dur": 1,
+    "args": {
+      "External id": 1051,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 26
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872946, "dur": 1,
+    "args": {
+      "External id": 1052,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 27
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872947, "dur": 0,
+    "args": {
+      "External id": 1053,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 28
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872949, "dur": 2,
+    "args": {
+      "External id": 1054,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 29
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872950, "dur": 0,
+    "args": {
+      "External id": 1055,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 30
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::scaled_dot_product_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872956, "dur": 51,
+    "args": {
+      "External id": 1056,"Concrete Inputs": ["", "", "", "", "0.", "True", ""], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "Scalar", "Scalar", ""], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 31
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_scaled_dot_product_flash_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872960, "dur": 45,
+    "args": {
+      "External id": 1057,"Concrete Inputs": ["", "", "", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 32
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872962, "dur": 1,
+    "args": {
+      "External id": 1058,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 33
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872963, "dur": 0,
+    "args": {
+      "External id": 1059,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 34
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872964, "dur": 1,
+    "args": {
+      "External id": 1060,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 35
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872965, "dur": 0,
+    "args": {
+      "External id": 1061,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 36
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872966, "dur": 1,
+    "args": {
+      "External id": 1062,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 37
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872966, "dur": 1,
+    "args": {
+      "External id": 1063,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 38
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_flash_attention_forward", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872968, "dur": 34,
+    "args": {
+      "External id": 1064,"Concrete Inputs": ["", "", "", "", "", "2048", "2048", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [2, 2048, 8, 64], [2, 2048, 8, 64], [], [], [], [], [], [], [], []], "Ev Idx": 39
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_like", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872970, "dur": 6,
+    "args": {
+      "External id": 1065,"Concrete Inputs": ["", "", "", "", "", ""], "Input type": ["c10::BFloat16", "", "", "", "", ""], "Input Dims": [[2, 2048, 8, 64], [], [], [], [], []], "Ev Idx": 40
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872971, "dur": 4,
+    "args": {
+      "External id": 1066,"Concrete Inputs": ["[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", "15", "0", "", ""], "Input type": ["ScalarList", "ScalarList", "Scalar", "Scalar", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 41
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872977, "dur": 4,
+    "args": {
+      "External id": 1067,"Concrete Inputs": ["[2, 8, 2048]", "6", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 42
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872985, "dur": 1,
+    "args": {
+      "External id": 1068,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 43
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872987, "dur": 0,
+    "args": {
+      "External id": 1069,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 44
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872997, "dur": 4,
+    "args": {
+      "External id": 1070,"Concrete Inputs": ["[0]", "15", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 45
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873002, "dur": 2,
+    "args": {
+      "External id": 1071,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 46
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873003, "dur": 1,
+    "args": {
+      "External id": 1072,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 47
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873008, "dur": 2,
+    "args": {
+      "External id": 1073,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 48
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873009, "dur": 1,
+    "args": {
+      "External id": 1074,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 49
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873014, "dur": 2,
+    "args": {
+      "External id": 1075,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 50
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873015, "dur": 0,
+    "args": {
+      "External id": 1076,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 51
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873017, "dur": 1,
+    "args": {
+      "External id": 1077,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 52
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873018, "dur": 0,
+    "args": {
+      "External id": 1078,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 53
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873019, "dur": 2,
+    "args": {
+      "External id": 1079,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 54
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873020, "dur": 1,
+    "args": {
+      "External id": 1080,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 55
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::scaled_dot_product_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873023, "dur": 48,
+    "args": {
+      "External id": 1081,"Concrete Inputs": ["", "", "", "", "0.", "True", ""], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "Scalar", "Scalar", ""], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 56
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_scaled_dot_product_flash_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873026, "dur": 44,
+    "args": {
+      "External id": 1082,"Concrete Inputs": ["", "", "", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 57
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873028, "dur": 1,
+    "args": {
+      "External id": 1083,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 58
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873028, "dur": 1,
+    "args": {
+      "External id": 1084,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 59
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873029, "dur": 2,
+    "args": {
+      "External id": 1085,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 60
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873030, "dur": 1,
+    "args": {
+      "External id": 1086,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 61
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873031, "dur": 1,
+    "args": {
+      "External id": 1087,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 62
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873032, "dur": 0,
+    "args": {
+      "External id": 1088,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 63
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_flash_attention_forward", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873033, "dur": 33,
+    "args": {
+      "External id": 1089,"Concrete Inputs": ["", "", "", "", "", "2048", "2048", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [2, 2048, 8, 64], [2, 2048, 8, 64], [], [], [], [], [], [], [], []], "Ev Idx": 64
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_like", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873035, "dur": 6,
+    "args": {
+      "External id": 1090,"Concrete Inputs": ["", "", "", "", "", ""], "Input type": ["c10::BFloat16", "", "", "", "", ""], "Input Dims": [[2, 2048, 8, 64], [], [], [], [], []], "Ev Idx": 65
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873037, "dur": 4,
+    "args": {
+      "External id": 1091,"Concrete Inputs": ["[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", "15", "0", "", ""], "Input type": ["ScalarList", "ScalarList", "Scalar", "Scalar", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 66
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873042, "dur": 6,
+    "args": {
+      "External id": 1092,"Concrete Inputs": ["[2, 8, 2048]", "6", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 67
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873052, "dur": 0,
+    "args": {
+      "External id": 1093,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 68
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873053, "dur": 1,
+    "args": {
+      "External id": 1094,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 69
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873062, "dur": 3,
+    "args": {
+      "External id": 1095,"Concrete Inputs": ["[0]", "15", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 70
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873067, "dur": 2,
+    "args": {
+      "External id": 1096,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 71
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873068, "dur": 1,
+    "args": {
+      "External id": 1097,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 72
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873073, "dur": 2,
+    "args": {
+      "External id": 1098,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 73
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873074, "dur": 0,
+    "args": {
+      "External id": 1099,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 74
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873078, "dur": 2,
+    "args": {
+      "External id": 1100,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 75
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873079, "dur": 0,
+    "args": {
+      "External id": 1101,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 76
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873081, "dur": 2,
+    "args": {
+      "External id": 1102,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 77
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873082, "dur": 0,
+    "args": {
+      "External id": 1103,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 78
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873084, "dur": 1,
+    "args": {
+      "External id": 1104,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 79
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873085, "dur": 0,
+    "args": {
+      "External id": 1105,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 80
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::scaled_dot_product_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873087, "dur": 48,
+    "args": {
+      "External id": 1106,"Concrete Inputs": ["", "", "", "", "0.", "True", ""], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "Scalar", "Scalar", ""], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 81
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_scaled_dot_product_flash_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873091, "dur": 43,
+    "args": {
+      "External id": 1107,"Concrete Inputs": ["", "", "", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 82
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873092, "dur": 3,
+    "args": {
+      "External id": 1108,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 83
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873094, "dur": 1,
+    "args": {
+      "External id": 1109,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 84
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873095, "dur": 2,
+    "args": {
+      "External id": 1110,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 85
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873096, "dur": 0,
+    "args": {
+      "External id": 1111,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 86
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873097, "dur": 1,
+    "args": {
+      "External id": 1112,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 87
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873098, "dur": 0,
+    "args": {
+      "External id": 1113,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 88
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_flash_attention_forward", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873099, "dur": 30,
+    "args": {
+      "External id": 1114,"Concrete Inputs": ["", "", "", "", "", "2048", "2048", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [2, 2048, 8, 64], [2, 2048, 8, 64], [], [], [], [], [], [], [], []], "Ev Idx": 89
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_like", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873101, "dur": 5,
+    "args": {
+      "External id": 1115,"Concrete Inputs": ["", "", "", "", "", ""], "Input type": ["c10::BFloat16", "", "", "", "", ""], "Input Dims": [[2, 2048, 8, 64], [], [], [], [], []], "Ev Idx": 90
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873102, "dur": 3,
+    "args": {
+      "External id": 1116,"Concrete Inputs": ["[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", "15", "0", "", ""], "Input type": ["ScalarList", "ScalarList", "Scalar", "Scalar", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 91
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873107, "dur": 4,
+    "args": {
+      "External id": 1117,"Concrete Inputs": ["[2, 8, 2048]", "6", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 92
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873114, "dur": 1,
+    "args": {
+      "External id": 1118,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 93
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873116, "dur": 0,
+    "args": {
+      "External id": 1119,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 94
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873124, "dur": 3,
+    "args": {
+      "External id": 1120,"Concrete Inputs": ["[0]", "15", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 95
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873131, "dur": 1,
+    "args": {
+      "External id": 1121,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 96
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873132, "dur": 0,
+    "args": {
+      "External id": 1122,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 97
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873136, "dur": 2,
+    "args": {
+      "External id": 1123,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 98
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873137, "dur": 1,
+    "args": {
+      "External id": 1124,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 99
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873142, "dur": 1,
+    "args": {
+      "External id": 1125,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 100
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873142, "dur": 1,
+    "args": {
+      "External id": 1126,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 101
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873144, "dur": 2,
+    "args": {
+      "External id": 1127,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 102
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873145, "dur": 1,
+    "args": {
+      "External id": 1128,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 103
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873147, "dur": 2,
+    "args": {
+      "External id": 1129,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 104
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873148, "dur": 0,
+    "args": {
+      "External id": 1130,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 105
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::scaled_dot_product_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873151, "dur": 44,
+    "args": {
+      "External id": 1131,"Concrete Inputs": ["", "", "", "", "0.", "True", ""], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "Scalar", "Scalar", ""], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 106
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_scaled_dot_product_flash_attention", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873154, "dur": 40,
+    "args": {
+      "External id": 1132,"Concrete Inputs": ["", "", "", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [2, 8, 2048, 64], [2, 8, 2048, 64], [], [], [], []], "Ev Idx": 107
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873155, "dur": 1,
+    "args": {
+      "External id": 1133,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 108
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873156, "dur": 0,
+    "args": {
+      "External id": 1134,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 109
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873157, "dur": 1,
+    "args": {
+      "External id": 1135,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 110
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873157, "dur": 1,
+    "args": {
+      "External id": 1136,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 111
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873158, "dur": 3,
+    "args": {
+      "External id": 1137,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 112
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873159, "dur": 2,
+    "args": {
+      "External id": 1138,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 113
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::_flash_attention_forward", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873162, "dur": 29,
+    "args": {
+      "External id": 1139,"Concrete Inputs": ["", "", "", "", "", "2048", "2048", "0.", "True", "False", "0.125"], "Input type": ["c10::BFloat16", "c10::BFloat16", "c10::BFloat16", "", "", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [2, 2048, 8, 64], [2, 2048, 8, 64], [], [], [], [], [], [], [], []], "Ev Idx": 114
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_like", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873163, "dur": 5,
+    "args": {
+      "External id": 1140,"Concrete Inputs": ["", "", "", "", "", ""], "Input type": ["c10::BFloat16", "", "", "", "", ""], "Input Dims": [[2, 2048, 8, 64], [], [], [], [], []], "Ev Idx": 115
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873164, "dur": 4,
+    "args": {
+      "External id": 1141,"Concrete Inputs": ["[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", "15", "0", "", ""], "Input type": ["ScalarList", "ScalarList", "Scalar", "Scalar", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 116
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873170, "dur": 3,
+    "args": {
+      "External id": 1142,"Concrete Inputs": ["[2, 8, 2048]", "6", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 117
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873177, "dur": 0,
+    "args": {
+      "External id": 1143,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 118
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873178, "dur": 0,
+    "args": {
+      "External id": 1144,"Concrete Inputs": ["[]", "4", "", "", "", ""], "Input type": ["ScalarList", "Scalar", "", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 119
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::empty", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873186, "dur": 4,
+    "args": {
+      "External id": 1145,"Concrete Inputs": ["[0]", "15", "0", "", "", ""], "Input type": ["ScalarList", "Scalar", "Scalar", "", "", ""], "Input Dims": [[], [], [], [], [], []], "Ev Idx": 120
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873191, "dur": 2,
+    "args": {
+      "External id": 1146,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 2048, 8, 64], [], []], "Ev Idx": 121
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873192, "dur": 1,
+    "args": {
+      "External id": 1147,"Concrete Inputs": ["", "[2, 8, 2048, 64]", "[1048576, 64, 512, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 2048, 8, 64], [], [], []], "Ev Idx": 122
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::transpose", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873201, "dur": 2,
+    "args": {
+      "External id": 1148,"Concrete Inputs": ["", "1", "2"], "Input type": ["c10::BFloat16", "Scalar", "Scalar"], "Input Dims": [[2, 8, 2048, 64], [], []], "Ev Idx": 123
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::as_strided", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873202, "dur": 0,
+    "args": {
+      "External id": 1149,"Concrete Inputs": ["", "[2, 2048, 8, 64]", "[1048576, 512, 64, 1]", ""], "Input type": ["c10::BFloat16", "ScalarList", "ScalarList", ""], "Input Dims": [[2, 8, 2048, 64], [], [], []], "Ev Idx": 124
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872852,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": 4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 125
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872874,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25427968, "Bytes": 131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 126
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872885,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": 8, "Addr": 94094109707392, "Device Id": -1, "Device Type": 0, "Ev Idx": 127
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872887,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 16, "Bytes": 8, "Addr": 94094112037184, "Device Id": -1, "Device Type": 0, "Ev Idx": 128
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872924,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": -131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 129
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872924,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": -8, "Addr": 94094109707392, "Device Id": -1, "Device Type": 0, "Ev Idx": 130
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872924,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 0, "Bytes": -8, "Addr": 94094112037184, "Device Id": -1, "Device Type": 0, "Ev Idx": 131
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872939,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 21102592, "Bytes": -4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 132
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872973,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": 4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 133
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872979,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25427968, "Bytes": 131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 134
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872986,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": 8, "Addr": 94094112043456, "Device Id": -1, "Device Type": 0, "Ev Idx": 135
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872987,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 16, "Bytes": 8, "Addr": 94094112043904, "Device Id": -1, "Device Type": 0, "Ev Idx": 136
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873006,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": -131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 137
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873006,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": -8, "Addr": 94094112043456, "Device Id": -1, "Device Type": 0, "Ev Idx": 138
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873006,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 0, "Bytes": -8, "Addr": 94094112043904, "Device Id": -1, "Device Type": 0, "Ev Idx": 139
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873012,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 21102592, "Bytes": -4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 140
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873039,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": 4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 141
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873044,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25427968, "Bytes": 131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 142
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873052,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": 8, "Addr": 94094113530112, "Device Id": -1, "Device Type": 0, "Ev Idx": 143
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873054,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 16, "Bytes": 8, "Addr": 94094113530624, "Device Id": -1, "Device Type": 0, "Ev Idx": 144
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873071,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": -131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 145
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873071,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": -8, "Addr": 94094113530112, "Device Id": -1, "Device Type": 0, "Ev Idx": 146
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873071,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 0, "Bytes": -8, "Addr": 94094113530624, "Device Id": -1, "Device Type": 0, "Ev Idx": 147
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873077,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 21102592, "Bytes": -4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 148
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873104,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": 4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 149
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873109,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25427968, "Bytes": 131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 150
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873115,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": 8, "Addr": 94094113536768, "Device Id": -1, "Device Type": 0, "Ev Idx": 151
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873116,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 16, "Bytes": 8, "Addr": 94094113537344, "Device Id": -1, "Device Type": 0, "Ev Idx": 152
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873134,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": -131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 153
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873134,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": -8, "Addr": 94094113536768, "Device Id": -1, "Device Type": 0, "Ev Idx": 154
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873135,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 0, "Bytes": -8, "Addr": 94094113537344, "Device Id": -1, "Device Type": 0, "Ev Idx": 155
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873140,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 21102592, "Bytes": -4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 156
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873166,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": 4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 157
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873172,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25427968, "Bytes": 131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 158
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873177,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": 8, "Addr": 94094113543616, "Device Id": -1, "Device Type": 0, "Ev Idx": 159
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873178,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 16, "Bytes": 8, "Addr": 94094113544192, "Device Id": -1, "Device Type": 0, "Ev Idx": 160
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873195,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 25296896, "Bytes": -131072, "Addr": 140487166001152, "Device Id": 0, "Device Type": 1, "Ev Idx": 161
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873195,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 8, "Bytes": -8, "Addr": 94094113543616, "Device Id": -1, "Device Type": 0, "Ev Idx": 162
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873195,
+    "args": {
+      "Total Reserved": 0, "Total Allocated": 0, "Bytes": -8, "Addr": 94094113544192, "Device Id": -1, "Device Type": 0, "Ev Idx": 163
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873205,
+    "args": {
+      "Total Reserved": 849346560, "Total Allocated": 21102592, "Bytes": -4194304, "Addr": 140487499448320, "Device Id": 0, "Device Type": 1, "Ev Idx": 164
+    }
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaStreamIsCapturing", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872880, "dur": 1,
+    "args": {
+      "External id": 4146,
+      "cbid": 317, "correlation": 4146
+    }
+  },
+  {
+    "ph": "f", "id": 4146, "pid": 3102384, "tid": 3102384, "ts": 1796374901872880,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaFuncSetAttribute", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872889, "dur": 1,
+    "args": {
+      "External id": 4148,
+      "cbid": 273, "correlation": 4148
+    }
+  },
+  {
+    "ph": "f", "id": 4148, "pid": 3102384, "tid": 3102384, "ts": 1796374901872889,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void pytorch_flash::flash_fwd_kernel<pytorch_flash::Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, pytorch_flash::Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, true, false, true, false>(pytorch_flash::Flash_fwd_params)", "pid": 0, "tid": 7,
+    "ts": 1796374901872908, "dur": 132,
+    "args": {
+      "External id": 4149,
+      "queued": 0, "device": 0, "context": 1,
+      "stream": 7, "correlation": 4149,
+      "registers per thread": 255,
+      "shared memory": 49152,
+      "blocks per SM": 2,
+      "warps per SM": 8,
+      "grid": [16, 2, 8],
+      "block": [128, 1, 1],
+      "est. achieved occupancy %": 17
+    }
+  },
+  {
+    "ph": "f", "id": 4149, "pid": 0, "tid": 7, "ts": 1796374901872908,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872892, "dur": 17,
+    "args": {
+      "External id": 4149,
+      "cbid": 211, "correlation": 4149
+    }
+  },
+  {
+    "ph": "s", "id": 4149, "pid": 3102384, "tid": 3102384, "ts": 1796374901872892,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaStreamIsCapturing", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872984, "dur": 0,
+    "args": {
+      "External id": 4189,
+      "cbid": 317, "correlation": 4189
+    }
+  },
+  {
+    "ph": "f", "id": 4189, "pid": 3102384, "tid": 3102384, "ts": 1796374901872984,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaFuncSetAttribute", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872988, "dur": 0,
+    "args": {
+      "External id": 4191,
+      "cbid": 273, "correlation": 4191
+    }
+  },
+  {
+    "ph": "f", "id": 4191, "pid": 3102384, "tid": 3102384, "ts": 1796374901872988,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void pytorch_flash::flash_fwd_kernel<pytorch_flash::Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, pytorch_flash::Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, true, false, true, false>(pytorch_flash::Flash_fwd_params)", "pid": 0, "tid": 7,
+    "ts": 1796374901873041, "dur": 131,
+    "args": {
+      "External id": 4192,
+      "queued": 0, "device": 0, "context": 1,
+      "stream": 7, "correlation": 4192,
+      "registers per thread": 255,
+      "shared memory": 49152,
+      "blocks per SM": 2,
+      "warps per SM": 8,
+      "grid": [16, 2, 8],
+      "block": [128, 1, 1],
+      "est. achieved occupancy %": 17
+    }
+  },
+  {
+    "ph": "f", "id": 4192, "pid": 0, "tid": 7, "ts": 1796374901873041,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901872989, "dur": 5,
+    "args": {
+      "External id": 4192,
+      "cbid": 211, "correlation": 4192
+    }
+  },
+  {
+    "ph": "s", "id": 4192, "pid": 3102384, "tid": 3102384, "ts": 1796374901872989,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaStreamIsCapturing", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873050, "dur": 0,
+    "args": {
+      "External id": 4232,
+      "cbid": 317, "correlation": 4232
+    }
+  },
+  {
+    "ph": "f", "id": 4232, "pid": 3102384, "tid": 3102384, "ts": 1796374901873050,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaFuncSetAttribute", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873055, "dur": 0,
+    "args": {
+      "External id": 4234,
+      "cbid": 273, "correlation": 4234
+    }
+  },
+  {
+    "ph": "f", "id": 4234, "pid": 3102384, "tid": 3102384, "ts": 1796374901873055,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void pytorch_flash::flash_fwd_kernel<pytorch_flash::Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, pytorch_flash::Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, true, false, true, false>(pytorch_flash::Flash_fwd_params)", "pid": 0, "tid": 7,
+    "ts": 1796374901873173, "dur": 131,
+    "args": {
+      "External id": 4235,
+      "queued": 0, "device": 0, "context": 1,
+      "stream": 7, "correlation": 4235,
+      "registers per thread": 255,
+      "shared memory": 49152,
+      "blocks per SM": 2,
+      "warps per SM": 8,
+      "grid": [16, 2, 8],
+      "block": [128, 1, 1],
+      "est. achieved occupancy %": 17
+    }
+  },
+  {
+    "ph": "f", "id": 4235, "pid": 0, "tid": 7, "ts": 1796374901873173,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873055, "dur": 4,
+    "args": {
+      "External id": 4235,
+      "cbid": 211, "correlation": 4235
+    }
+  },
+  {
+    "ph": "s", "id": 4235, "pid": 3102384, "tid": 3102384, "ts": 1796374901873055,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaStreamIsCapturing", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873113, "dur": 0,
+    "args": {
+      "External id": 4275,
+      "cbid": 317, "correlation": 4275
+    }
+  },
+  {
+    "ph": "f", "id": 4275, "pid": 3102384, "tid": 3102384, "ts": 1796374901873113,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaFuncSetAttribute", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873117, "dur": 0,
+    "args": {
+      "External id": 4277,
+      "cbid": 273, "correlation": 4277
+    }
+  },
+  {
+    "ph": "f", "id": 4277, "pid": 3102384, "tid": 3102384, "ts": 1796374901873117,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void pytorch_flash::flash_fwd_kernel<pytorch_flash::Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, pytorch_flash::Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, true, false, true, false>(pytorch_flash::Flash_fwd_params)", "pid": 0, "tid": 7,
+    "ts": 1796374901873305, "dur": 131,
+    "args": {
+      "External id": 4278,
+      "queued": 0, "device": 0, "context": 1,
+      "stream": 7, "correlation": 4278,
+      "registers per thread": 255,
+      "shared memory": 49152,
+      "blocks per SM": 2,
+      "warps per SM": 8,
+      "grid": [16, 2, 8],
+      "block": [128, 1, 1],
+      "est. achieved occupancy %": 17
+    }
+  },
+  {
+    "ph": "f", "id": 4278, "pid": 0, "tid": 7, "ts": 1796374901873305,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873118, "dur": 4,
+    "args": {
+      "External id": 4278,
+      "cbid": 211, "correlation": 4278
+    }
+  },
+  {
+    "ph": "s", "id": 4278, "pid": 3102384, "tid": 3102384, "ts": 1796374901873118,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaStreamIsCapturing", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873175, "dur": 0,
+    "args": {
+      "External id": 4318,
+      "cbid": 317, "correlation": 4318
+    }
+  },
+  {
+    "ph": "f", "id": 4318, "pid": 3102384, "tid": 3102384, "ts": 1796374901873175,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaFuncSetAttribute", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873179, "dur": 0,
+    "args": {
+      "External id": 4320,
+      "cbid": 273, "correlation": 4320
+    }
+  },
+  {
+    "ph": "f", "id": 4320, "pid": 3102384, "tid": 3102384, "ts": 1796374901873179,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "kernel", "name": "void pytorch_flash::flash_fwd_kernel<pytorch_flash::Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, pytorch_flash::Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, false, true, false, true, false>(pytorch_flash::Flash_fwd_params)", "pid": 0, "tid": 7,
+    "ts": 1796374901873437, "dur": 131,
+    "args": {
+      "External id": 4321,
+      "queued": 0, "device": 0, "context": 1,
+      "stream": 7, "correlation": 4321,
+      "registers per thread": 255,
+      "shared memory": 49152,
+      "blocks per SM": 2,
+      "warps per SM": 8,
+      "grid": [16, 2, 8],
+      "block": [128, 1, 1],
+      "est. achieved occupancy %": 17
+    }
+  },
+  {
+    "ph": "f", "id": 4321, "pid": 0, "tid": 7, "ts": 1796374901873437,
+    "cat": "ac2g", "name": "ac2g", "bp": "e"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaLaunchKernel", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873180, "dur": 4,
+    "args": {
+      "External id": 4321,
+      "cbid": 211, "correlation": 4321
+    }
+  },
+  {
+    "ph": "s", "id": 4321, "pid": 3102384, "tid": 3102384, "ts": 1796374901873180,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaDeviceSynchronize", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873234, "dur": 337,
+    "args": {
+      "External id": 4338,
+      "cbid": 165, "correlation": 4338
+    }
+  },
+  {
+    "ph": "s", "id": 4338, "pid": 3102384, "tid": 3102384, "ts": 1796374901873234,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "ph": "X", "cat": "cuda_runtime", "name": "cudaDeviceSynchronize", "pid": 3102384, "tid": 3102384,
+    "ts": 1796374901873587, "dur": 1,
+    "args": {
+      "External id": 4342,
+      "cbid": 165, "correlation": 4342
+    }
+  },
+  {
+    "ph": "s", "id": 4342, "pid": 3102384, "tid": 3102384, "ts": 1796374901873587,
+    "cat": "ac2g", "name": "ac2g"
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 3102384, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 3102384, "tid": 0,
+    "args": {
+      "labels": "CPU"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 3102384, "tid": 0,
+    "args": {
+      "sort_index": 3102384
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 0, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 0, "tid": 0,
+    "args": {
+      "labels": "GPU 0"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 0, "tid": 0,
+    "args": {
+      "sort_index": 16777216
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 1, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 1, "tid": 0,
+    "args": {
+      "labels": "GPU 1"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 1, "tid": 0,
+    "args": {
+      "sort_index": 16777217
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 2, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 2, "tid": 0,
+    "args": {
+      "labels": "GPU 2"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 2, "tid": 0,
+    "args": {
+      "sort_index": 16777218
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 3, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 3, "tid": 0,
+    "args": {
+      "labels": "GPU 3"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 3, "tid": 0,
+    "args": {
+      "sort_index": 16777219
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 4, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 4, "tid": 0,
+    "args": {
+      "labels": "GPU 4"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 4, "tid": 0,
+    "args": {
+      "sort_index": 16777220
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 5, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 5, "tid": 0,
+    "args": {
+      "labels": "GPU 5"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 5, "tid": 0,
+    "args": {
+      "sort_index": 16777221
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 6, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 6, "tid": 0,
+    "args": {
+      "labels": "GPU 6"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 6, "tid": 0,
+    "args": {
+      "sort_index": 16777222
+    }
+  },
+  {
+    "name": "process_name", "ph": "M", "ts": 1796374901870933, "pid": 7, "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "name": "process_labels", "ph": "M", "ts": 1796374901870933, "pid": 7, "tid": 0,
+    "args": {
+      "labels": "GPU 7"
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 7, "tid": 0,
+    "args": {
+      "sort_index": 16777223
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 1796374901870933, "pid": 0, "tid": 7,
+    "args": {
+      "name": "stream 7 "
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 0, "tid": 7,
+    "args": {
+      "sort_index": 7
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 1796374901870933, "pid": 3102384, "tid": 3102384,
+    "args": {
+      "name": "thread 3102384 (python)"
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 3102384, "tid": 3102384,
+    "args": {
+      "sort_index": 3102384
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 1796374901870933, "pid": 3102384, "tid": 3102384,
+    "args": {
+      "name": "thread 3102384 (python)"
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 1796374901870933, "pid": 3102384, "tid": 3102384,
+    "args": {
+      "sort_index": 3102384
+    }
+  },
+  {
+    "ph": "X", "cat": "Trace", "ts": 1796374901870864, "dur": 2730,
+    "pid": "Spans", "tid": "PyTorch Profiler",
+    "name": "PyTorch Profiler (0)",
+    "args": {
+      "Op count": 0
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 1796374901870864,
+    "pid": "Spans", "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "name": "Iteration Start: PyTorch Profiler", "ph": "i", "s": "g",
+    "pid": "Traces", "tid": "Trace PyTorch Profiler", "ts": 1796374901870864
+  },
+  {
+    "name": "Record Window End", "ph": "i", "s": "g",
+    "pid": "", "tid": "", "ts": 1796374901874030
+  }
+  ],
+  "traceName": "raw/profiler/sdpa_auto.trace.json"
+}

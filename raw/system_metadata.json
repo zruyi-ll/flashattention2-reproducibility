@@ -1,0 +1,17 @@
+{
+  "os_release": "Linux-5.15.0-185-generic-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "cpu_count": 96,
+  "upstream_release": "v2.7.4.post1",
+  "git_ref": {
+    "ref": "refs/tags/v2.7.4.post1",
+    "node_id": "REF_kwDOHXVlhLZyZWZzL3RhZ3MvdjIuNy40LnBvc3Qx",
+    "url": "https://api.github.com/repos/Dao-AILab/flash-attention/git/refs/tags/v2.7.4.post1",
+    "object": {
+      "sha": "5231d95fe13733fb534c01895f7ea88c6a6c7793",
+      "type": "commit",
+      "url": "https://api.github.com/repos/Dao-AILab/flash-attention/git/commits/5231d95fe13733fb534c01895f7ea88c6a6c7793"
+    }
+  },
+  "license_error": "<urlopen error [Errno 101] Network is unreachable>"
+}

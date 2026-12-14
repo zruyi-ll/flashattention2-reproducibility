@@ -1,0 +1,1071 @@
+[
+  {
+    "name": "aten::transpose",
+    "count": 15,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 26,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::as_strided",
+    "count": 15,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 3,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::scaled_dot_product_attention",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 16,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": -545259520
+  },
+  {
+    "name": "aten::_scaled_dot_product_attention_math",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 109,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": -16,
+    "self_cuda_memory_bytes": -796917760
+  },
+  {
+    "name": "aten::mul",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 1810,
+    "self_cuda_us": 30,
+    "self_cpu_memory_bytes": 8,
+    "self_cuda_memory_bytes": 20971520
+  },
+  {
+    "name": "cudaLaunchKernel",
+    "count": 75,
+    "input_shapes": [],
+    "self_cpu_us": 266,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, at::detail::Array<char*, 2> >(int, at::native::AUnaryFunctor<c10::BFloat16, c10::BFloat16, c10::BFloat16, at::native::binary_internal::MulFunctor<float> >, at::detail::Array<char*, 2>)",
+    "count": 10,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 55,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::ones",
+    "count": 5,
+    "input_shapes": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 24,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::empty",
+    "count": 30,
+    "input_shapes": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 107,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 104857600
+  },
+  {
+    "name": "aten::fill_",
+    "count": 10,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 42,
+    "self_cuda_us": 50,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, at::detail::Array<char*, 1> >(int, at::native::FillFunctor<bool>, at::detail::Array<char*, 1>)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 25,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::tril",
+    "count": 5,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 37,
+    "self_cuda_us": 75,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 16777216
+  },
+  {
+    "name": "void at::native::triu_tril_kernel<bool, int, false>(at::cuda::detail::TensorInfo<bool, int>, at::cuda::detail::TensorInfo<bool, int>, long, long)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 75,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::zeros_like",
+    "count": 5,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 14,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": -8388608
+  },
+  {
+    "name": "aten::empty_like",
+    "count": 5,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 15,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 8388608
+  },
+  {
+    "name": "aten::empty_strided",
+    "count": 5,
+    "input_shapes": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 19,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 41943040
+  },
+  {
+    "name": "aten::zero_",
+    "count": 5,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ]
+    ],
+    "self_cpu_us": 10,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, at::detail::Array<char*, 1> >(int, at::native::FillFunctor<c10::BFloat16>, at::detail::Array<char*, 1>)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 25,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::logical_not",
+    "count": 5,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ]
+    ],
+    "self_cpu_us": 13,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::logical_not",
+    "count": 5,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        0
+      ]
+    ],
+    "self_cpu_us": 35,
+    "self_cuda_us": 25,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::resize_",
+    "count": 5,
+    "input_shapes": [
+      [
+        0
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 20,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 20971520
+  },
+  {
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::logical_not_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#10}::operator()() const::{lambda(bool)#1}, at::detail::Array<char*, 2> >(int, at::native::logical_not_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#10}::operator()() const::{lambda(bool)#1}, at::detail::Array<char*, 2>)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 25,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::masked_fill_",
+    "count": 5,
+    "input_shapes": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 25,
+    "self_cuda_us": 25,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::masked_fill_kernel(at::TensorIterator&, c10::Scalar const&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16, bool)#1}, at::detail::Array<char*, 3> >(int, at::native::(anonymous namespace)::masked_fill_kernel(at::TensorIterator&, c10::Scalar const&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16, bool)#1}, at::detail::Array<char*, 3>)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 25,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::transpose",
+    "count": 10,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 24,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::as_strided",
+    "count": 20,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::mul",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 46,
+    "self_cuda_us": 25,
+    "self_cpu_memory_bytes": 8,
+    "self_cuda_memory_bytes": 20971520
+  },
+  {
+    "name": "aten::matmul",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        64,
+        2048
+      ]
+    ],
+    "self_cpu_us": 48,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": -33554432
+  },
+  {
+    "name": "aten::expand",
+    "count": 10,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 18,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::reshape",
+    "count": 10,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 26,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::clone",
+    "count": 10,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 35,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::empty_like",
+    "count": 10,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 15,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::copy_",
+    "count": 10,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 49,
+    "self_cuda_us": 90,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#12}::operator()() const::{lambda(c10::BFloat16)#1} const&)::{lambda(int)#1})",
+    "count": 20,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 265,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::_unsafe_view",
+    "count": 10,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 2,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::expand",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 10,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::as_strided",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::reshape",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 10,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::clone",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 21,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::empty_like",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 5,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::copy_",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 21,
+    "self_cuda_us": 145,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::_unsafe_view",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        64,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 7,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::bmm",
+    "count": 5,
+    "input_shapes": [
+      [
+        16,
+        2048,
+        64
+      ],
+      [
+        16,
+        64,
+        2048
+      ]
+    ],
+    "self_cpu_us": 79,
+    "self_cuda_us": 591,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 671088640
+  },
+  {
+    "name": "cudaOccupancyMaxActiveBlocksPerMultiprocessor",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 2,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_nn",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 591,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::_unsafe_view",
+    "count": 5,
+    "input_shapes": [
+      [
+        16,
+        2048,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::add_",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 29,
+    "self_cuda_us": 1670,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::softmax",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 6,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::_softmax",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 33,
+    "self_cuda_us": 1379,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 671088640
+  },
+  {
+    "name": "aten::matmul",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      [
+        2,
+        8,
+        2048,
+        64
+      ]
+    ],
+    "self_cpu_us": 45,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": -37748736
+  },
+  {
+    "name": "aten::expand",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      [],
+      []
+    ],
+    "self_cpu_us": 8,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::as_strided",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 3,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::reshape",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 5,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::view",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        8,
+        2048,
+        2048
+      ],
+      []
+    ],
+    "self_cpu_us": 3,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::bmm",
+    "count": 5,
+    "input_shapes": [
+      [
+        16,
+        2048,
+        2048
+      ],
+      [
+        16,
+        2048,
+        64
+      ]
+    ],
+    "self_cpu_us": 48,
+    "self_cuda_us": 930,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 20971520
+  },
+  {
+    "name": "aten::_unsafe_view",
+    "count": 5,
+    "input_shapes": [
+      [
+        16,
+        2048,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<c10::BFloat16> const&)::{lambda(int)#1})",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 1670,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::contiguous",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 3,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::clone",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 10,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::empty_like",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 7,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::copy_",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      []
+    ],
+    "self_cpu_us": 22,
+    "self_cuda_us": 30,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "[memory]",
+    "count": 11,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": -176160768
+  },
+  {
+    "name": "void at::native::(anonymous namespace)::cunn_SoftMaxForward<8, c10::BFloat16, float, c10::BFloat16, at::native::(anonymous namespace)::SoftMaxForwardEpilogue>(c10::BFloat16*, c10::BFloat16 const*, int)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 1379,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "ampere_bf16_s16816gemm_bf16_64x128_ldg8_f2f_stages_64x3_nn",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 930,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "cudaDeviceSynchronize",
+    "count": 2,
+    "input_shapes": [],
+    "self_cpu_us": 3728,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  }
+]

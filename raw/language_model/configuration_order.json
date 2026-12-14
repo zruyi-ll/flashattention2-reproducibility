@@ -1,0 +1,218 @@
+[
+  {
+    "length": 127,
+    "mode": "validate",
+    "backend": "eager",
+    "batch": 2
+  },
+  {
+    "length": 127,
+    "mode": "validate",
+    "backend": "sdpa_math",
+    "batch": 2
+  },
+  {
+    "length": 127,
+    "mode": "validate",
+    "backend": "sdpa_auto",
+    "batch": 2
+  },
+  {
+    "length": 127,
+    "mode": "validate",
+    "backend": "flash_attn_2",
+    "batch": 2
+  },
+  {
+    "length": 512,
+    "mode": "train_step",
+    "backend": "eager",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "train_step",
+    "backend": "sdpa_math",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "inference",
+    "backend": "sdpa_auto_graph",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "inference",
+    "backend": "flash_attn_2",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "train_step",
+    "backend": "sdpa_auto",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "inference",
+    "backend": "sdpa_auto",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "train_step",
+    "backend": "eager",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "train_step",
+    "backend": "flash_attn_2",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "inference",
+    "backend": "flash_attn_2",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "inference",
+    "backend": "sdpa_math",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "inference",
+    "backend": "sdpa_auto_graph",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "inference",
+    "backend": "flash_attn_2_graph",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "inference",
+    "backend": "flash_attn_2_graph",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "inference",
+    "backend": "sdpa_math",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "inference",
+    "backend": "sdpa_auto_graph",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "inference",
+    "backend": "eager",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "learning",
+    "backend": "sdpa_math",
+    "batch": 8
+  },
+  {
+    "length": 512,
+    "mode": "inference",
+    "backend": "eager",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "inference",
+    "backend": "sdpa_auto",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "train_step",
+    "backend": "sdpa_math",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "inference",
+    "backend": "flash_attn_2_graph",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "train_step",
+    "backend": "flash_attn_2",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "train_step",
+    "backend": "flash_attn_2",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "train_step",
+    "backend": "sdpa_auto",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "inference",
+    "backend": "flash_attn_2",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "train_step",
+    "backend": "sdpa_math",
+    "batch": 4
+  },
+  {
+    "length": 2048,
+    "mode": "train_step",
+    "backend": "eager",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "train_step",
+    "backend": "sdpa_auto",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "inference",
+    "backend": "sdpa_auto",
+    "batch": 4
+  },
+  {
+    "length": 512,
+    "mode": "inference",
+    "backend": "sdpa_math",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "inference",
+    "backend": "eager",
+    "batch": 4
+  },
+  {
+    "length": 128,
+    "mode": "learning",
+    "backend": "flash_attn_2",
+    "batch": 8
+  }
+]

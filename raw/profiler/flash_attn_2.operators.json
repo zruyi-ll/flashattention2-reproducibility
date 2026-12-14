@@ -1,0 +1,153 @@
+[
+  {
+    "name": "FlashAttnFunc",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [
+        2,
+        2048,
+        8,
+        64
+      ]
+    ],
+    "self_cpu_us": 1920,
+    "self_cuda_us": 616,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": -4852224
+  },
+  {
+    "name": "cudaDeviceGetAttribute",
+    "count": 15,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::empty_like",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 26,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 4194304
+  },
+  {
+    "name": "aten::empty_strided",
+    "count": 5,
+    "input_shapes": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 38,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 20971520
+  },
+  {
+    "name": "aten::empty",
+    "count": 15,
+    "input_shapes": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "self_cpu_us": 50,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 657920
+  },
+  {
+    "name": "cudaFuncSetAttribute",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 3,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "cudaLaunchKernel",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 313,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "void flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::bfloat16_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::bfloat16_t> >, false, true, false, false, true, true, false, false>(flash::Flash_fwd_params)",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 616,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "aten::alias",
+    "count": 5,
+    "input_shapes": [
+      [
+        2,
+        2048,
+        8,
+        64
+      ]
+    ],
+    "self_cpu_us": 8,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  },
+  {
+    "name": "[memory]",
+    "count": 5,
+    "input_shapes": [],
+    "self_cpu_us": 0,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": -20971520
+  },
+  {
+    "name": "cudaDeviceSynchronize",
+    "count": 2,
+    "input_shapes": [],
+    "self_cpu_us": 296,
+    "self_cuda_us": 0,
+    "self_cpu_memory_bytes": 0,
+    "self_cuda_memory_bytes": 0
+  }
+]
